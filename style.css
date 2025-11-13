@@ -1,0 +1,100 @@
+.box_update{
+    display: flex;
+    width: 400px;
+    height: 300px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    z-index: 5;
+    flex-direction: column;
+    align-items: center;
+    background-color: darkslategrey;
+    color: beige;
+    padding: 20px;
+}
+
+.close{
+    display: none;
+}
+
+.done {
+    color: green;
+    text-decoration: line-through;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+    
+header, footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+    
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+    
+.forma {
+    margin-bottom: 20px;
+}
+    
+.task_name {
+    padding: 10px;
+    font-size: 16px;
+}
+    
+.add_button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+    
+.tasks_block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+    
+.task {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+    
+.task_button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+    
+.button {
+    background-color: #008CBA;
+    color: white;
+    padding: 8px 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer a{
+    color: #ddd;
+}
